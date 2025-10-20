@@ -6,7 +6,7 @@
 ### Entrant
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores the entrant’s personal profile and history of events. Lets them join or leave waiting lists, accept or decline invitations from lotteries, optionally provide location when joining an event, and receive notifications about event status or lottery results. | Event, WaitingList, Notification, Geolocation, Firebase |
+| Stores the entrant’s personal profile and history of events, as well as their device. Lets them join or leave waiting lists, accept or decline invitations from lotteries, optionally provide location when joining an event, and receive notifications about event status or lottery results. | Event, WaitingList, Notification, Geolocation, Firebase |
 
 ### Event
 | Responsibilities | Collaborators |
@@ -26,7 +26,7 @@
 ### Firebase
 | Responsibilities | Collaborators |
 | --- | --- |
-| Handles storage and retrieval of all data, including entrants, organizers, events, waiting lists, and notifications. Ensures real-time updates, security, and persistence. | Entrant, Organizer, Event, WaitingList, Notification, Lottery, Admin, SignUpActivity, MainActivityOrganizer, MainActivityEntrant, EventActivityEntrant, EventActivityOrganizer | 
+| Handles storage and retrieval of all data (such as user name, device, event name, etc.) including entrants, organizers, events, waiting lists, and notifications. Ensures real-time updates, security, and persistence. | Entrant, Organizer, Event, WaitingList, Notification, Lottery, Admin, SignUpActivity, MainActivityOrganizer, MainActivityEntrant, EventActivityEntrant, EventActivityOrganizer | 
 
 ### Geolocation
 | Responsibilities | Collaborators |
@@ -56,12 +56,12 @@
 ### Organizer
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores the organizer’s profile and allows them to create and manage events. They can set registration rules, participant limits, enable or disable geolocation verification, see entrants’ information, run lotteries, and send notifications to entrants. | Event, WaitingList, Notification, Geolocation, Firebase |
+| Stores the organizer’s profile and device and allows them to create and manage events. They can set registration rules, participant limits, enable or disable geolocation verification, see entrants’ information, run lotteries, and send notifications to entrants. | Event, WaitingList, Notification, Geolocation, Firebase |
 
-SignUpActivity
+### SignUpActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Lets entrants and organizers create an account by entering their personal information, such as name, email, and optional phone number. It saves the data to Firebase and sends the user to the correct main menu based on their role. | Entrant, Organizer, MainActivityEntrant, MainActivityOrganizer, Firebase |
+| Lets entrants and organizers create an account by entering their personal information, such as name, email, and optional phone number. It registers the device of the user and saves the data to Firebase. Also sends the user to the correct main menu based on their role. | Entrant, Organizer, MainActivityEntrant, MainActivityOrganizer, Firebase |
 
 ### WaitingList
 | Responsibilities | Collaborators |
