@@ -9,16 +9,8 @@ This page documents major discussions, deliverable updates, and decisions for pr
 
 * [October 10th, 2025](#october-10th-2025)
 
-  * [Agenda](#agenda)
-  * [Deliverable Assignments](#deliverable-assignments)
-  * [Notes](#notes)
 * [October 15th, 2025](#october-15th-2025)
 
-  * [Agenda](#agenda-1)
-  * [Discussion Points](#discussion-points)
-  * [Progress Updates](#progress-updates)
-  * [Technical Notes](#technical-notes)
-  * [Next Steps](#next-steps)
 
 ---
 
