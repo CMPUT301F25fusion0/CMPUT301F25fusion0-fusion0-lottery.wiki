@@ -15,7 +15,7 @@
 <img width="1400" alt="Storyboard_Usecase_flow" src="https://github.com/user-attachments/assets/fabba7b4-bf0f-4ef0-bcef-dfed6fbd5c67" />
 <img width="1400"  alt="Storyboard_usecase_flow1" src="https://github.com/user-attachments/assets/d61772e9-4238-4123-8bcd-8d452dc6fad0" />
 
-<img width="5659" height="5724" alt="Frame 2 (1)" src="https://github.com/user-attachments/assets/6e88d29c-a2f0-436b-bdcc-4f1ce3e8a5b2" />
+<img src="https://github.com/user-attachments/assets/6e88d29c-a2f0-436b-bdcc-4f1ce3e8a5b2" alt="Storyboard Use Case Flow for Organizer" style="max-width:100%; height:auto;">
 
 
 
