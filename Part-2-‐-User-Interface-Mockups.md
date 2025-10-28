@@ -1,8 +1,7 @@
 ## Storyboard Screen Descriptions:  
 
 
-<img width="1400" alt="Storyboard description" src="https://github.com/user-attachments/assets/a20684d5-0ba3-4bef-9575-00a8735c5409" />
-
+<img width="1400" alt="Storyboard description (1)" src="https://github.com/user-attachments/assets/8dfc563b-2cbc-403b-b949-582ebd5a6f49" />
 <img width="1400" alt="Storyboard2" src="https://github.com/user-attachments/assets/f1961f68-369c-4778-9c87-ab9e40471b56" />
 
 
