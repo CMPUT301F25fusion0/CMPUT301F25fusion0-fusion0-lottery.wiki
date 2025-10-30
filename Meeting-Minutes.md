@@ -11,6 +11,10 @@ This page documents major discussions, deliverable updates, and decisions for pr
 
 * [October 15th, 2025](#october-15th-2025)
 
+* [October 22, 2025](#october-22-2025)
+
+* [October 25, 2025](#october-25-2025)
+
 
 ---
 
@@ -113,7 +117,64 @@ Focus on assigning milestones to **high-risk or high-impact** backlog items.
 
 ---
 
+## October 22, 2025 
+- dabi took notes
 
+Agenda - talking about delieverables
+
+Deliverable Assignments
+- 10 delieverables 
+- deliverable 2 - documentation 
+- crc cards need to updated and things
+- deliverable 3: test cases - make test cases for everything and make sure test cases are running
+DONT LEAVE UNTIL LAST MIN AND DO IT IN EACH PR REQUEST
+- make start up uml document and keep updating it
+- must update uml all da time
+- do all the little things
+- backlog: when we assign user stories check the backlog
+- update milestones
+- everything replies on firebase so get that set up first (sprint planning) 
+- half of user stories by nov. 7th
+DO THE DATABASE THATS THE HIGHEST PRIORITES CONNECT IT ALL TO THE DATABASE
+- document sprint planning
+- keep consistent and comit everything and then make a merg request
+- after reading week we do demo of our app
+- DO DATABASE AND NAVIGATION THOSE ARE IMPORTANT FOR THE DEMO!
+- we kind of want to have a half ready app it will make the navigation easier
+- try high risk level ones first 
+- starting with sign up page and things that are more seamless to do
+
+Notes
+- feedback will be given back latest on monday
+- split 23 user stories up over 2 weeks so maybe 2 user stories per person per week maybe?
+- do UI and back end of the app is working too
+- in the code base make sure we have java docs and comments on all the stuff to make it easier
+- ideally go off crc cards
+- set goals each week on what we do
+- in this lab we should look at the firebase because it would help for the app
+- try and get database done after midterm
+- do user stories that are related to each other
+
+- in this lab we should look at the firebase because it would help for the app
+- try and get database done after midterm
+- set up listeners
+
+---
+
+## October 25, 2025 
+- 30minute meeting
+
+Organized and selected which User Stories to complete for the halfway milestone. Each member will choose two to do every week. Joshua is setting up the firestore for the project.
+
+User:
+Merimoy
+Bhoomi
+Dabi
+
+Organizer:
+Joshua
+Minseo
+Thi
 
 ###  Navigation
 
