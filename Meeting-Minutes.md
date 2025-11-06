@@ -15,6 +15,8 @@ This page documents major discussions, deliverable updates, and decisions for pr
 
 * [October 25, 2025](#october-25-2025)
 
+* [November 5, 2025](#november-05-2025)
+
 
 ---
 
@@ -175,6 +177,25 @@ Organizer:
 Joshua
 Minseo
 Thi
+
+## November 05, 2025
+
+due date part 3 on friday
+
+deliverables for part 4 too
+- code as best as we can
+- make sure we are doing java docs
+
+- everything should have header comments and put it in the java docs headers
+- dont actually compile html for java docs
+-test cases and write test case thats a requirement for the app and UI testing and app testing
+- uml should have notes for things that are unclear
+- mock up story boards make sure we have it consistent in mock ups crc and story board
+- just write what we did each week etc
+- demo the app like fully etc ike if im a user etc... it should flow
+- last week of labs we have 4 min to present
+- consistent working on github / we good w that doe
+- consistent work should push ur own work on to github
 
 ###  Navigation
 
