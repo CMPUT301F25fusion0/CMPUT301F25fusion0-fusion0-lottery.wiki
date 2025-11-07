@@ -28,7 +28,10 @@
 # Part 3
 ---------
 ### Thi
-*
+* US 02.01.01 Allows organizers to create events and share them via unique QR codes.
+* US 02.03.01 Allows organizers to set a maximum number of entrants for the waiting list.
+* US 02.01.04 Lets organizers define start and end dates for event registration.
+* Fix merge conflicts and modified codebase in final merge
 
 ### Joshua
 * Created the database
