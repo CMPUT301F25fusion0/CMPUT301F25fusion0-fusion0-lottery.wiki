@@ -40,7 +40,15 @@
 * 
 
 ### Bhoomi
-* 
+* US 01.01.01: Implemented feature for entrants to join an event’s waiting list.
+
+*US 01.01.02: Added ability for entrants to leave the waiting list.
+
+*US 01.01.03: Created event list view showing joinable events.
+
+*US 01.01.04: Implemented filters by interest and date using spinner and date pickers.
+
+*Added test cases and Javadocs
 
 ### Minseo
 * Edited CRC cards
