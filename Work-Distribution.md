@@ -49,7 +49,11 @@
 * Contributed to organization of code and final merging of code making sure it ran smooth for the halfway point
 
 ### Mersimoy
-* 
+* Created signup page (US 01.02.02) and role selection page
+* Implemented device identification (US 01.07.01) to allow users to use the app without password
+* Implemented QR code scanning functionality (US 01.06.01) which allows the entrant to scan promotional codes to view the details of the event within the app
+* wrote tests for QR scanner UI and User model class
+* Edited Storyboard and added javadoc
 
 ### Bhoomi
 * US 01.01.01: Implemented feature for entrants to join an event’s waiting list.
