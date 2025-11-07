@@ -25,3 +25,25 @@
 * Contributed to uploading and managing page for CRC cards in the Wiki
 * Contributed to planning out project tasks
 -----
+# Part 3
+---------
+### Thi
+*
+
+### Joshua
+* 
+
+### Dabi
+* 
+
+### Mersimoy
+* 
+
+### Bhoomi
+* 
+
+### Minseo
+* Edited CRC cards
+* Contributed to implementing some features for Organizer
+* Contributed to making UML diagram
+-----
