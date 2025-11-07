@@ -37,6 +37,8 @@
 * US 01.02.02: Entrant able to update profile information; email, name etc.
 * US 01.02.04: Entrant is able to delete profile completely
 * US 01.02.03: Entrant is able to see history of events they signed up for + have left/ Cancelled
+* US 01.04.01: Started to implement but not fully finished
+* US 01.04.02: Started to implement but not fully finished
 * Contributed to organization of code and final merging of code making sure it ran smooth for the halfway point
 
 ### Mersimoy
