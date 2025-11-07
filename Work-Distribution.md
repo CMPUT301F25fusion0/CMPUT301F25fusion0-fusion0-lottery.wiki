@@ -31,7 +31,11 @@
 *
 
 ### Joshua
-* 
+* Created the database
+* US 02.02.01: Organizer is able to see entrants in waiting list sorted by name
+* US 02.04.01: Organizer is able to upload an image for the event poser when creating the event
+* US 02.04.02: Organizer is able to edit the poster in the 'Manage Event' screen and upload a new image for the poster
+* Contributed to UML diagram 
 
 ### Dabi
 * US 01.02.02: Entrant able to update profile information; email, name etc.
