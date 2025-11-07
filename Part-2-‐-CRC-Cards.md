@@ -1,69 +1,54 @@
-### Admin
+### MainActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Lets administrators add, remove, or edit events, entrants, organizers, and images. Reviews logs of notifications and actions to manage app content and enforce policies. | Event, Entrant, Organizer, WaitingList, Lottery, Notification, Firebase |
+| System's initial starting point where it replaces the screen with different fragments that users can interact with, depending on the different buttons or interactables they clicked | FragmentSignUp, EventLottery, FragmentRoleSelection, FragmentOrganizer, EventFragmentEntrant, FirebaseAuth, FirebaseFirestore, User |
 
-### Entrant
+### User
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores the entrant’s personal profile and history of events, as well as their device. Lets them join or leave waiting lists, accept or decline invitations from lotteries, optionally provide location when joining an event, and receive notifications about event status or lottery results. | Event, WaitingList, Notification, Geolocation, Firebase |
+| Stores user information such as name, email, phone number, device id, and role, which is then uploaded to firebase within the app. Depending on if they are an Entrant or Organizer, they will have access to different screens. | MainActivity, FragmentSignUp, FragmentRoleSelection, EventFragmentEntrant, FirestoreFirestore, FirebaseAuth |
+
+### FragmentSignUp
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allows users of the app to sign up by entering their name, email, and phone number (optional). | User, FragmentRoleSelection, MainActivity |
+
+### FragmentRoleSelection
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allows users to select their role as Entrant or Organizer, then leads them to the correct screen depending on their role | MainActivity, FragmentSignUp, FirebaseAuth, FirebaseFirestore, User |
 
 ### Event
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores all the event details, including name, description, date, time, location, poster, organizer, entrants, attendees, waiting list, registration limits, and whether geolocation is required. Provides information for lotteries and notifications. | Entrant, Organizer, WaitingList, Notification, Firebase | 
+| Stores all the event details, including eventid, name, description, start date, end date, time, location, price, poster URL, waiting list, registration limits, registration start and end date, and QR code URL. This is then uploaded to firebase | EventArrayAdapter, EventCreationActivity, EventFragmentEntrant, EventLottery, FragmentOrganizer, QRScannerActivity, FirebaseFirestore | 
 
-### EventActivityEntrant
+### EventLottery
 | Responsibilities | Collaborators |
 | --- | --- |
-| Lets entrants view details about an event, scan a QR code to access event information, join or leave the waiting list, accept or decline invitations from the lottery, see how many people are on the waiting list, optionally share their location, and receive notifications about the lottery results or event changes. | Entrant, Event, WaitingList, Notification, Geolocation, Firebase |
+| Main menu for Entrants where they can search for events using a QR code, or just by filtering it. Entrants can click events for more information. | MainActivity, FragmentRoleSelection, QRScannerActivity, EventFragmentEntrant, Event, FirebaseFirestore |
 
-### EventActivityOrganizer
+### EventFragmentEntrant
 | Responsibilities | Collaborators |
 | --- | --- |
-| Lets organizers create, edit, or delete events; set registration periods and participant limits; upload or update posters; see entrants and attendees; run lotteries and draw replacement participants if needed; send notifications to entrants; optionally require geolocation; and export participant lists as CSV. | Organizer, Event, WaitingList, Lottery, Notification, Geolocation, Firebase |
+| Allows Entrants to view more information about an event and also join the waiting list | Event, EventLottery, FirebaseFirestore, User |
 
-### Firebase
+### QRScannerActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Handles storage and retrieval of all data (such as user name, device, event name, etc.) including entrants, organizers, events, waiting lists, and notifications. Ensures real-time updates, security, and persistence. | Entrant, Organizer, Event, WaitingList, Notification, Lottery, Admin, SignUpActivity, MainActivityOrganizer, MainActivityEntrant, EventActivityEntrant, EventActivityOrganizer | 
+| Allows the app to access the device camera so that users can scan a QR code to find an event to register for | EventLottery | 
 
-### Geolocation
+### FragmentOrganizer
 | Responsibilities | Collaborators |
 | --- | --- |
-| Gets the entrant’s device location, checks it if the event requires verification, and provides location information to organizers to display on maps. | Entrant, Organizer, EventActivityEntrant, EventActivityOrganizer | 
+| Main menu for Organizers. They can view events, event details, and create new events. | MainActivity, Event, EventArrayAdapter, EventCreationActivity, FirebaseFirestore | 
 
-### Lottery
+### EventArrayAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| Randomly selects entrants from waiting lists to participate in events. Draws replacements if someone declines and triggers notifications to inform entrants of their status. | Entrant, Event, WaitingList, Notification, Firebase | 
+| An adapter used to organize how the custom class "Event" will be displayed in a listview | Event, FragmentOrganizer | 
 
-### MainActivityEntrant
+### EventCreationActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Shows entrants a simple main menu where they can see events available to join, filter events by their interests or schedule, check their event participation history, and go to event pages to join or leave waiting lists. | Entrant, Event, EventActivityEntrant, Firebase |
-
-### MainActivityOrganizer
-| Responsibilities | Collaborators |
-| --- | --- |
-| Gives organizers a main menu to create new events, edit or view existing events, manage participants, run lotteries, and send notifications. | Organizer, EventActivityOrganizer, Event, Firebase | 
-
-### Notification
-| Responsibilities | Collaborators |
-| --- | --- |
-| Sends messages to entrants, organizers, and admins about lottery results, event updates, cancellations, and other important information. Lets users opt in or out of receiving notifications. | Entrant, Event, WaitingList, Organizer, Admin, Lottery, Firebase |
-
-### Organizer
-| Responsibilities | Collaborators |
-| --- | --- |
-| Stores the organizer’s profile and device and allows them to create and manage events. They can set registration rules, participant limits, enable or disable geolocation verification, see entrants’ information, run lotteries, and send notifications to entrants. | Event, WaitingList, Notification, Geolocation, Firebase |
-
-### SignUpActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Lets entrants and organizers create an account by entering their personal information, such as name, email, and optional phone number. It registers the device of the user and saves the data to Firebase. Also sends the user to the correct main menu based on their role. | Entrant, Organizer, MainActivityEntrant, MainActivityOrganizer, Firebase |
-
-### WaitingList
-| Responsibilities | Collaborators |
-| --- | --- |
-| Keeps a list of entrants who want to join an event, updates the list when entrants accept, decline, or cancel, interacts with the lottery system to select participants, and triggers notifications when status changes. | Entrant, Event, Lottery, Notification |
+| Allows Organizers to create new events that is then added to firebase. | Event, FragmentOrganizer, FirebaseFirestore |
