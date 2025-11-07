@@ -21,7 +21,7 @@
 ### Event
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores all the event details, including eventid, name, description, start date, end date, time, location, price, poster URL, waiting list, registration limits, registration start and end date, and QR code URL. This is then uploaded to firebase | EventArrayAdapter, EventCreationActivity, EventFragmentEntrant, EventLottery, FragmentOrganizer, QRScannerActivity, FirebaseFirestore | 
+| Stores all the event details, including eventid, name, description, start date, end date, time, location, price, poster URL, waiting list, registration limits, registration start and end date, and QR code URL. This is then uploaded to firebase | EventArrayAdapter, EventCreationActivity, EventFragmentEntrant, EventLottery, FragmentOrganizer, QRScannerActivity, FirebaseFirestore, Event | 
 
 ### EventLottery
 | Responsibilities | Collaborators |
