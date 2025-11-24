@@ -11,7 +11,8 @@
 
 ## Storyboard Use Case Flows:   
 
-<img width="1400" alt="User storyboard" src="https://github.com/user-attachments/assets/b0441a60-2d8c-416a-a2d0-7fa6e37b4b93" />
+<img width="1400" alt="storyboard2 (2)" src="https://github.com/user-attachments/assets/73fb02c9-d5b1-414b-a1d9-d91d074998d6" />
+
 
 <img width="1400" alt="Admin Storyboard" src="https://github.com/user-attachments/assets/c0f22505-6839-4897-9c76-852ce0ab537b" />
 
