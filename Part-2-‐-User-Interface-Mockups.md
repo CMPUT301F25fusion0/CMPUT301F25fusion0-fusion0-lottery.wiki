@@ -13,9 +13,7 @@
 
 <img width="1400" alt="storyboard2 (2)" src="https://github.com/user-attachments/assets/73fb02c9-d5b1-414b-a1d9-d91d074998d6" />
 
-
-<img width="1400" alt="Admin Storyboard" src="https://github.com/user-attachments/assets/c0f22505-6839-4897-9c76-852ce0ab537b" />
-
+<img width="1400" alt="storyboard 3" src="https://github.com/user-attachments/assets/9b290d56-f125-4026-88da-1deca64f4640" />
 
 <img src="https://github.com/user-attachments/assets/6e88d29c-a2f0-436b-bdcc-4f1ce3e8a5b2" alt="Storyboard Use Case Flow for Organizer" style="max-width:100%; height:auto;">
 
