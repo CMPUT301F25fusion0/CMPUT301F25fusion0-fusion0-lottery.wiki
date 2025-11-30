@@ -52,3 +52,55 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Allows Organizers to create new events that is then added to firebase. | Event, FragmentOrganizer, FirebaseFirestore |
+
+### BrowseEventsAdapter
+| --- | --- |
+| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
+
+### BrowseEventsFragment
+| --- | --- |
+| Allows Admins to see all events, if they are active or inactive, delete events, and view event details. Can switch between other Admin fragments | Event, FirebaseFirestore, BrowseEventsAdapter, BrowseImagesFragment, BrowseNotificationsFragment, BrowseProfilesFragment, FirebaseFirestore |
+
+### BrowseImagesFragment
+| --- | --- |
+| Allows Admins to see all images/posters uploaded onto the app for an Event, as well as select and delete them. Can switch between other Admin fragments | Event, FirebaseFirestore, BrowseEventsFragment, BrowseNotificationsFragment, BrowseProfilesFragment, ImageBrowserAdapter |
+
+### ImageBrowserAdapter
+| --- | --- |
+| An adapter used to display images uploaded for Events within the BrowseImagesFragment for Admins | Event, BrowseImagesFragment |
+
+### BrowseNotificationsFragment
+| --- | --- |
+| Allows Admins to see all notifications from all users of the app | Event, BrowseEventsFragment, BrowseImagesFragment, FirebaseFirestore, NotificationLogAdapter, NotificationLogger|
+
+### BrowseProfileAdapter
+| --- | --- |
+| An adapter used to organize and display user information for Admins | User, BrowseProfileFragment |
+
+### BrowseProfileFragment
+| --- | --- |
+| Allows Admin to view all User information and delete Users from the app | User, BrowseEventsFragment, BrowseImagesFragment, BrowseNotificationsFragment, BrowseProfileAdapter, FirebaseFirestore |
+
+### INCOMPLETE 
+
+### BrowseEventsAdapter
+| --- | --- |
+| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
+
+### BrowseEventsAdapter
+| --- | --- |
+| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
+
+### BrowseEventsAdapter
+| --- | --- |
+| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
+
+### BrowseEventsAdapter
+| --- | --- |
+| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
+
+### BrowseEventsAdapter
+| --- | --- |
+| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
+
+
