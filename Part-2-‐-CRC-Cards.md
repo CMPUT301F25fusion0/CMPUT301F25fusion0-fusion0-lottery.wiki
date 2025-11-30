@@ -54,52 +54,64 @@
 | Allows Organizers to create new events that is then added to firebase. | Event, FragmentOrganizer, FirebaseFirestore |
 
 ### BrowseEventsAdapter
+| Responsibilities | Collaborators |
 | --- | --- |
 | An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
 
 ### BrowseEventsFragment
+| Responsibilities | Collaborators |
 | --- | --- |
 | Allows Admins to see all events, if they are active or inactive, delete events, and view event details. Can switch between other Admin fragments | Event, FirebaseFirestore, BrowseEventsAdapter, BrowseImagesFragment, BrowseNotificationsFragment, BrowseProfilesFragment, FirebaseFirestore |
 
 ### BrowseImagesFragment
+| Responsibilities | Collaborators |
 | --- | --- |
 | Allows Admins to see all images/posters uploaded onto the app for an Event, as well as select and delete them. Can switch between other Admin fragments | Event, FirebaseFirestore, BrowseEventsFragment, BrowseNotificationsFragment, BrowseProfilesFragment, ImageBrowserAdapter |
 
 ### ImageBrowserAdapter
+| Responsibilities | Collaborators |
 | --- | --- |
 | An adapter used to display images uploaded for Events within the BrowseImagesFragment for Admins | Event, BrowseImagesFragment |
 
 ### BrowseNotificationsFragment
+| Responsibilities | Collaborators |
 | --- | --- |
 | Allows Admins to see all notifications from all users of the app | Event, BrowseEventsFragment, BrowseImagesFragment, FirebaseFirestore, NotificationLogAdapter, NotificationLogger|
 
 ### BrowseProfileAdapter
+| Responsibilities | Collaborators |
 | --- | --- |
 | An adapter used to organize and display user information for Admins | User, BrowseProfileFragment |
 
 ### BrowseProfileFragment
+| Responsibilities | Collaborators |
 | --- | --- |
 | Allows Admin to view all User information and delete Users from the app | User, BrowseEventsFragment, BrowseImagesFragment, BrowseNotificationsFragment, BrowseProfileAdapter, FirebaseFirestore |
 
 ### INCOMPLETE 
 
 ### BrowseEventsAdapter
+| Responsibilities | Collaborators |
 | --- | --- |
 | An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
 
 ### BrowseEventsAdapter
+| Responsibilities | Collaborators |
 | --- | --- |
 | An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
 
 ### BrowseEventsAdapter
+| Responsibilities | Collaborators |
 | --- | --- |
 | An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
 
 ### BrowseEventsAdapter
+| Responsibilities | Collaborators |
 | --- | --- |
 | An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
 
 ### BrowseEventsAdapter
+| Responsibilities | Collaborators |
 | --- | --- |
 | An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
 
