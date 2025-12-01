@@ -130,6 +130,9 @@
 * Created test cases for admin and entrant
 
 ### Minseo
-*
+* US 03.01.01
+* US 03.02.01
+* Updated and completed CRC cards
+* Updated UML diagram
 
 -----
