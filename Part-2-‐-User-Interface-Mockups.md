@@ -12,7 +12,7 @@
 
 <img width="1400" alt="Frame 10" src="https://github.com/user-attachments/assets/4036a8a8-2eef-4c38-90d1-46c6bf4dff06" />
 
-<img width="1400" alt="Frame 14" src="https://github.com/user-attachments/assets/af7a8624-b571-401f-ad86-c40b60804bbf"
+<img width="1400" alt="Frame 14" src="https://github.com/user-attachments/assets/af7a8624-b571-401f-ad86-c40b60804bbf" />
 
 <img width="1400" alt="Frame 16" src="https://github.com/user-attachments/assets/0fb3283a-346e-4b94-b885-c4ad837e7fd9" />
 
