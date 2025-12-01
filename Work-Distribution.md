@@ -85,6 +85,7 @@
 * US 02.07.02
 * US 02.06.05
 * Javadocs and test cases for organizer view
+* Fixed implementation bugs with firebase and event creation
 
 ### Joshua
 *
