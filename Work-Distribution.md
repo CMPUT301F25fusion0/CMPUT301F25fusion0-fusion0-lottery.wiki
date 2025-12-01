@@ -81,7 +81,12 @@
 *
 
 ### Dabi
-*
+* Edited UI to make it match for organizer
+* finished implementing notification pages
+* Updated figma UI and storyboard cases
+* US 01.04.01: Finished
+* US 01.04.02: Finished
+* Implemented other UI edits and misc bug fixes within EventArrayAdapter
 
 ### Mersimoy
 *
