@@ -71,3 +71,25 @@
 * Contributed to implementing some features for Organizer
 * Contributed to making UML diagram
 -----
+
+# Part 4
+---------
+### Thi
+*
+
+### Joshua
+*
+
+### Dabi
+*
+
+### Mersimoy
+*
+
+### Bhoomi
+*
+
+### Minseo
+*
+
+-----
