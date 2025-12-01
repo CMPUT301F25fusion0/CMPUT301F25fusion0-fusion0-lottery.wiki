@@ -113,41 +113,80 @@
 | --- | --- |
 | Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
 
+### FragmentMapView
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays the location of the Entrant on a map | |
+
+### FragmentSelectedEntrants
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays all entrants that were selected by the lottery for an event. Can redraw entrants if they have declined the invitation | |
+
+### FragmentUpdatePoster
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allows the Organizer of an event to update the poster for an Event they created | |
+
+### FragmentWaitingList
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays the waiting list for an Event | FinalListEntrant |
+
+### HistoryFragment
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays the history of actions that the Entrant committed on the app, such as which events they signed up for | |
+
+### LotteryWinners
+| Responsibilities | Collaborators |
+| --- | --- |
+| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+
 ### INCOMPLETE 
 
 
 
 
  
-### FragmentMapView
-| Responsibilities | Collaborators |
-| --- | --- |
-| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
 
-### FragmentFinalList
+### LotteryWinners
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
 
-### FragmentFinalList
+### LotteryWinners
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
 
-### FragmentFinalList
+### LotteryWinners
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
 
-### FragmentFinalList
+### LotteryWinners
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
 
-### FragmentFinalList
+### LotteryWinners
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+
+### LotteryWinners
+| Responsibilities | Collaborators |
+| --- | --- |
+| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+
+### LotteryWinners
+| Responsibilities | Collaborators |
+| --- | --- |
+| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+
+
+
 
 
 
