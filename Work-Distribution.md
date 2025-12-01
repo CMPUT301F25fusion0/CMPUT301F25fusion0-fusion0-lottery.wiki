@@ -126,7 +126,8 @@
 * US 03.04.01 
 * US 01.05.04 
 * US 01.05.05 
-* Added javadocs and test cases for admin
+* Added javadocs admin and entrant
+* Created test cases for admin and entrant
 
 ### Minseo
 *
