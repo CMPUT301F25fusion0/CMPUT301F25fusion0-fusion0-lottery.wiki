@@ -75,7 +75,16 @@
 # Part 4
 ---------
 ### Thi
-*
+* US 03.08.01
+* US 02.02.02
+* US 02.02.03
+* US 02.01.01
+* US 02.05.01
+* US 02.07.03
+* US 02.07.01
+* US 02.07.02
+* US 02.06.05
+* Javadocs and test cases for organizer view
 
 ### Joshua
 *
