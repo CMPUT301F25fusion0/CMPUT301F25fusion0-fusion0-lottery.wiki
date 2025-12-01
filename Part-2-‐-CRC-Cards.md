@@ -1,3 +1,4 @@
+## General
 ### MainActivity
 | Responsibilities | Collaborators |
 | --- | --- |
