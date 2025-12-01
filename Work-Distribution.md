@@ -91,8 +91,8 @@
 * Fixed implementation bugs with firebase and event creation
 
 ### Joshua
-* Updated Edit Events date errors
-* Fixed Organizer UI
+* Fixed Edit Events date errors
+* Updated Organizer XML and UI
 * US 02.05.01 Selecting entrants
 * US 02.05.02
 * US 02.05.03
