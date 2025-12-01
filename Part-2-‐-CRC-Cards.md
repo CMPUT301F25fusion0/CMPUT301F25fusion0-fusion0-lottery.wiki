@@ -29,11 +29,6 @@
 | --- | --- |
 | Allows the app to access the device camera so that users can scan a QR code to find an event to register for | ZXingScannerView | 
 
-### FinalListEntrant
-| Responsibilities | Collaborators |
-| --- | --- |
-| Represents an Entrant that is in the final, accepted list of an Event after the lottery and after Entrants confirm their enrollment | None |
-
 ## Entrant-Specific
 ### EventLottery
 | Responsibilities | Collaborators |
@@ -69,6 +64,11 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Allows Entrants to update their profile information as well as delete their account | FirebaseFirestore, FirebaseAuth, FirebaseUser |
+
+### FinalListEntrant
+| Responsibilities | Collaborators |
+| --- | --- |
+| Represents an Entrant that is in the final, accepted list of an Event after the lottery and after Entrants confirm their enrollment | None |
 
 ## Organizer-Specific
 ### FragmentOrganizer
