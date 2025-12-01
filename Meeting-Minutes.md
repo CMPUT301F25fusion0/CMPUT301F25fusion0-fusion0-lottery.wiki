@@ -197,6 +197,61 @@ deliverables for part 4 too
 - consistent working on github / we good w that doe
 - consistent work should push ur own work on to github
 
+## November 25th 2025
+1. Demo Schedule
+
+The official demo schedule will likely be released next week.
+
+We should expect to receive exact time slots during the upcoming lab session.
+
+Everyone should be prepared to present as early as next week depending on the assigned times.
+
+2. Demo Structure & Timing
+
+Each group will have a total of 4 minutes for the demo portion:
+
+3 minutes for the live demonstration of the project.
+
+1 minute for setup/transition before presenting.
+
+After the demo, there will be an additional 1 minute dedicated to questions from the TA or instructor.
+
+3. Demo Expectations
+
+The demo should clearly showcase:
+
+Core functionality.
+
+Any unique features or design decisions.
+
+Error handling or edge cases (if relevant).
+
+Keep explanations concise and avoid getting stuck on minor technical issues—time is limited.
+
+4. UML, Testing, and Documentation
+
+We will be evaluated on UML diagrams, testing, and understanding of design decisions.
+
+The TA noted that they will be focusing on “subtle parts” of the project:
+
+Consistency between UML and codebase.
+
+Clear justification for design choices (classes, patterns, architecture).
+
+Proper unit testing structure and coverage.
+
+Handling edge cases and maintaining good coding practices.
+
+5. Action Items
+
+Finalize UML diagrams and ensure they accurately reflect the current implementation.
+
+Review all test cases, especially those that cover boundary conditions.
+
+Rehearse the demo to fit within the 3-minute limit and decide who presents what.
+
+Prepare brief explanations for design choices and project structure in case these come up during the Q&A.
+
 ###  Navigation
 
 * [ Back to Top](#project-meeting-minutes)
