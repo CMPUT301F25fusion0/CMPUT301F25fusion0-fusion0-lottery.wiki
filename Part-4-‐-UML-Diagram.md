@@ -1,3 +1,3 @@
 ## UML Diagram
 
-<img width="3981" height="5046" alt="Part 4 UML drawio (2)" src="https://github.com/user-attachments/assets/0fe72327-115f-4779-a974-129e24835fb5" />
+<img width="3981" height="5046" alt="Part 4 UML drawio (4)" src="https://github.com/user-attachments/assets/b2e555d7-75b2-436e-9387-9b62b53328df" />
