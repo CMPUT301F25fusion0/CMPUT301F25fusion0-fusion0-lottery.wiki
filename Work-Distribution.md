@@ -75,20 +75,28 @@
 # Part 4
 ---------
 ### Thi
-* US 03.08.01
+* US 02.01.01
 * US 02.02.02
 * US 02.02.03
-* US 02.01.01
 * US 02.05.01
-* US 02.07.03
+* US 02.06.02
+* US 02.06.03
+* US 02.06.04
+* US 02.06.05
 * US 02.07.01
 * US 02.07.02
-* US 02.06.05
+* US 02.07.03
+* US 03.08.01
 * Javadocs and test cases for organizer view
 * Fixed implementation bugs with firebase and event creation
 
 ### Joshua
-*
+* Updated Edit Events date errors
+* US 02.05.01 Selecting entrants
+* US 02.05.02
+* US 02.05.03
+* US 02.06.01
+* Updated and finished UML
 
 ### Dabi
 * Edited UI to make it match for organizer
