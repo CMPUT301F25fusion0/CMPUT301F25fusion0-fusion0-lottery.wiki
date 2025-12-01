@@ -4,9 +4,7 @@
 
 <img width="1400" alt="Frame 2 (3)" src="https://github.com/user-attachments/assets/adf7dc4d-43e1-486e-93d8-653856e45b02" />
 
-<img width="5941" height="3154" alt="Frame 3" src="https://github.com/user-attachments/assets/275e2bef-9274-4794-9961-32946844eda5" />
-
-
+<img width="1400" alt="Frame 6 (1)" src="https://github.com/user-attachments/assets/82d261ac-5c8b-412c-b4e5-c94f89d9ac9c" />
 
 
 
