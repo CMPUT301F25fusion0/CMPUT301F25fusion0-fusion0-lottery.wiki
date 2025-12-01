@@ -141,7 +141,7 @@
 ### LotteryWinners
 | Responsibilities | Collaborators |
 | --- | --- |
-| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+| A new data transfer object that represents users that have been chosen by the lottery system for an Event | |
 
 ### INCOMPLETE 
 
@@ -150,40 +150,50 @@
 
  
 
-### LotteryWinners
+### ManageEvents
 | Responsibilities | Collaborators |
 | --- | --- |
-| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+| Displays the information of a selected event in addition to its poster and Event QR code for the Organizer that created the event. The Organizer can then edit the event |  |
 
-### LotteryWinners
+### MyEventAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+| An adapter that helps display the Entrant's status in Events they have registered for, such as the waiting status and selected Events ||
 
-### LotteryWinners
+### MyEventsActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+| Displays the Entrant's current Events that they were selected for as well as any Events they are waiting to be selected for | |
 
-### LotteryWinners
+### NotificationCenterFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+| Displays a screen that allows Entrants to choose whether or not they want to be notified when selected for an event, in addition to clearing all notifications they have received | |
 
-### LotteryWinners
+### NotificationLog
 | Responsibilities | Collaborators |
 | --- | --- |
-| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+| Stores all information about a notification for a certain Event such as the notification log ID, Organizer name, Entrant name, etc. that can be displayed for Admin's in the notification log | |
 
-### LotteryWinners
+### NotificationLogAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+| An adapter to properly show all information about a notification to an Admin | |
 
-### LotteryWinners
+### NotificationLogger 
 | Responsibilities | Collaborators |
 | --- | --- |
-| A new data transfer object that represents users that have been chosen by the lottery system for an Event| |
+| Helper class that assists in adding notification logs into the FirebaseFirestore database | |
+
+### UpdateProfileFragment
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allows Entrants to update their profile information as well as delete their account | |
+
+### WaitingListEntrants
+| Responsibilities | Collaborators |
+| --- | --- |
+| Stores Entrant name, join date, and acceptance status for an Event waiting list | |
 
 
 
