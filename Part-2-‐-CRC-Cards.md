@@ -1,67 +1,67 @@
 ### MainActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| System's initial starting point where it replaces the screen with different fragments that users can interact with, depending on the different buttons or interactables they clicked | FragmentSignUp, EventLottery, FragmentRoleSelection, FragmentOrganizer, EventFragmentEntrant, FirebaseAuth, FirebaseFirestore, User |
+| System's initial starting point where it replaces the screen with different fragments that users can interact with, depending on the different buttons or interactables they clicked | FragmentSignUp, EventLottery, FragmentRoleSelection, FragmentOrganizer, EventFragmentEntrant, FirebaseAuth, FirebaseFirestore, BrowseEventsFragment, User |
 
 ### User
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores user information such as name, email, phone number, device id, and role, which is then uploaded to firebase within the app. Depending on if they are an Entrant or Organizer, they will have access to different screens. | MainActivity, FragmentSignUp, FragmentRoleSelection, EventFragmentEntrant, FirestoreFirestore, FirebaseAuth |
+| Stores user information such as name, email, phone number, device id, and role, which is then uploaded to firebase within the app. Depending on if they are an Entrant or Organizer, they will have access to different screens. | None |
 
 ### FragmentSignUp
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows users of the app to sign up by entering their name, email, and phone number (optional). | User, FragmentRoleSelection, MainActivity |
+| Allows users of the app to sign up by entering their name, email, and phone number (optional). | User, FragmentRoleSelection, MainActivity, FirebaseFirestore |
 
 ### FragmentRoleSelection
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows users to select their role as Entrant or Organizer, then leads them to the correct screen depending on their role | MainActivity, FragmentSignUp, FirebaseAuth, FirebaseFirestore, User |
+| Allows users to select their role as Entrant or Organizer, then leads them to the correct screen depending on their role | MainActivity, EventLottery, FragmentOrganizer, FirebaseAuth, FirebaseFirestore |
 
 ### Event
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores all the event details, including eventid, name, description, start date, end date, time, location, price, poster URL, waiting list, registration limits, registration start and end date, and QR code URL. This is then uploaded to firebase | EventArrayAdapter, EventCreationActivity, EventFragmentEntrant, EventLottery, FragmentOrganizer, QRScannerActivity, FirebaseFirestore, Event | 
+| Stores all the event details, including eventid, name, description, start date, end date, time, location, price, poster URL, waiting list, registration limits, registration start and end date, and QR code URL. This is then uploaded to firebase | None | 
 
 ### EventLottery
 | Responsibilities | Collaborators |
 | --- | --- |
-| Main menu for Entrants where they can search for events using a QR code, or just by filtering it. Entrants can click events for more information. | MainActivity, FragmentRoleSelection, QRScannerActivity, EventFragmentEntrant, Event, FirebaseFirestore |
+| Main menu for Entrants where they can search for events using a QR code, or just by filtering it. Entrants can click events for more information. | MainActivity, FragmentRoleSelection, QRScannerActivity, EventFragmentEntrant, FirebaseFirestore, HistoryFragment, MyEventsActivity, NotificationCenterFragment, UpdateProfileFragment |
 
 ### EventFragmentEntrant
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows Entrants to view more information about an event and also join the waiting list | Event, EventLottery, FirebaseFirestore, User |
+| Allows Entrants to view more information about an event and also join the waiting list | FirebaseFirestore |
 
 ### QRScannerActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows the app to access the device camera so that users can scan a QR code to find an event to register for | EventLottery | 
+| Allows the app to access the device camera so that users can scan a QR code to find an event to register for | ZXingScannerView | 
 
 ### FragmentOrganizer
 | Responsibilities | Collaborators |
 | --- | --- |
-| Main menu for Organizers. They can view events, event details, and create new events. | MainActivity, Event, EventArrayAdapter, EventCreationActivity, FirebaseFirestore | 
+| Main menu for Organizers. They can view events, event details, and create new events. | MainActivity, Event, EventArrayAdapter, EventCreationActivity, FirebaseFirestore, ManageEvents, FragmentRoleSelection | 
 
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| An adapter used to organize how the custom class "Event" will be displayed in a listview | Event, FragmentOrganizer | 
+| An adapter used to organize how the custom class "Event" will be displayed in a listview | Event | 
 
 ### EventCreationActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows Organizers to create new events that is then added to firebase. | Event, FragmentOrganizer, FirebaseFirestore |
+| Allows Organizers to create new events that is then added to firebase. | Event, FirebaseFirestore |
 
 ### BrowseEventsAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| An adapter used to organize how Events are displayed for Admins | Event, BrowseEventsFragment |
+| An adapter used to organize how Events are displayed for Admins | Event |
 
 ### BrowseEventsFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows Admins to see all events, if they are active or inactive, delete events, and view event details. Can switch between other Admin fragments | MainActivity, Event, BrowseEventsAdapter, BrowseImagesFragment, BrowseNotificationsFragment, BrowseProfilesFragment, FirebaseFirestore |
+| Allows Admins to see all events, if they are active or inactive, delete events, and view event details. Can switch between other Admin fragments | Event, BrowseEventsAdapter, BrowseImagesFragment, BrowseNotificationsFragment, BrowseProfilesFragment, FirebaseFirestore |
 
 ### BrowseImagesFragment
 | Responsibilities | Collaborators |
@@ -71,17 +71,17 @@
 ### ImageBrowserAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| An adapter used to display images uploaded for Events within the BrowseImagesFragment for Admins | Event, BrowseImagesFragment |
+| An adapter used to display images uploaded for Events within the BrowseImagesFragment for Admins | Event |
 
 ### BrowseNotificationsFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows Admins to see all notifications from all users of the app | Event, BrowseEventsFragment, BrowseImagesFragment, FirebaseFirestore, NotificationLogAdapter, NotificationLogger, NotificationLog |
+| Allows Admins to see all notifications from all users of the app | Event, BrowseEventsFragment, BrowseImagesFragment, BrowseProfileFragment, FirebaseFirestore, NotificationLogAdapter, NotificationLog |
 
 ### BrowseProfileAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| An adapter used to organize and display user information for Admins | User, BrowseProfileFragment |
+| An adapter used to organize and display user information for Admins | User |
 
 ### BrowseProfileFragment
 | Responsibilities | Collaborators |
@@ -91,17 +91,17 @@
 ### CancelledEntrant
 | Responsibilities | Collaborators |
 | --- | --- |
-| A class that represent and holds Entrant information who rejected an event invitation or have been rejected by the Organizer after being picked by the lottery system. Shows reason for cancelling | FirebaseFirestore, FragmentCancelledEntrants |
+| A class that represent and holds Entrant information who rejected an event invitation or have been rejected by the Organizer after being picked by the lottery system. Shows reason for cancelling | None |
 
 ### FinalListEntrant
 | Responsibilities | Collaborators |
 | --- | --- |
-| Represents an Entrant that is in the final, accepted list of an Event after the lottery and after Entrants confirm their enrollment | FragmentFinalList |
+| Represents an Entrant that is in the final, accepted list of an Event after the lottery and after Entrants confirm their enrollment | None |
 
 ### FragmentCancelledEntrants
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows Organizers to see all cancelled Entrants (whether that be Entrants who declined invitations or have been rejected by an Organizer) | FirebaseFirestore, CancelledEntrant, ManageEvents |
+| Allows Organizers to see all cancelled Entrants (whether that be Entrants who declined invitations or have been rejected by an Organizer) | FirebaseFirestore, CancelledEntrant, NotificationLogger |
 
 ### FragmentEditEvent
 | Responsibilities | Collaborators |
@@ -111,79 +111,79 @@
 ### FragmentFinalList
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FirebaseFirestore, FinalListEntrant, ManageEvents |
+| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FirebaseFirestore, FinalListEntrant, ManageEvents, NotificationLogger |
 
 ### FragmentMapView
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the location of the Entrant on a map | FirebaseFirestore, FragmentWaitingList |
+| Displays the location of the Entrant on a map | FirebaseFirestore |
 
 ### FragmentSelectedEntrants
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays all entrants that were selected by the lottery for an event. Can redraw entrants if they have declined the invitation | ManageEvents, LotteryWinners, FirebaseFirestore |
+| Displays all entrants that were selected by the lottery for an event. Can redraw entrants if they have declined the invitation | NotificationLogger, LotteryWinners FirebaseFirestore |
 
 ### FragmentUpdatePoster
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows the Organizer of an event to update the poster for an Event they created | FirebaseFirestore, ManageEvents|
+| Allows the Organizer of an event to update the poster for an Event they created | FirebaseFirestore, ManageEvents, MainActivity |
 
 ### FragmentWaitingList
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the waiting list for an Event | FirebaseFirestore, WaitingListEntrants, ManageEvents, |
+| Displays the waiting list for an Event | FirebaseFirestore, WaitingListEntrants, FragmentMapView |
 
 ### HistoryFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the history of actions that the Entrant committed on the app, such as which events they signed up for | FirebaseFirestore, EventLottery |
+| Displays the history of actions that the Entrant committed on the app, such as which events they signed up for | FirebaseFirestore, FirebaseAuth, EventFragmentEntrant |
 
 ### LotteryWinners
 | Responsibilities | Collaborators |
 | --- | --- |
-| A new data transfer object that represents users that have been chosen by the lottery system for an Event | FragmentSelectedEntrants |
+| A new data transfer object that represents users that have been chosen by the lottery system for an Event | None |
 
 ### ManageEvents
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the information of a selected event in addition to its poster and Event QR code for the Organizer that created the event. The Organizer can then edit the event | FirebaseFirestore, FragmentWaitingList, FragmentSelectedEntrants, FragmentFinalList, FragmentCancelledEntrants, FragmentEditEvent, FragmentOrganizer, FragmentUpdatePoster |
+| Displays the information of a selected event in addition to its poster and Event QR code for the Organizer that created the event. The Organizer can then edit the event | FirebaseFirestore, FragmentWaitingList, FragmentSelectedEntrants, FragmentFinalList, FragmentCancelledEntrants, FragmentEditEvent, FragmentOrganizer, FragmentUpdatePoster, Event |
 
 ### MyEventAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| An adapter that helps display the Entrant's status in Events they have registered for, such as the waiting status and selected Events | Event, MyEventsActivity |
+| An adapter that helps display the Entrant's status in Events they have registered for, such as the waiting status and selected Events | Event |
 
 ### MyEventsActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the Entrant's current Events that they were selected for as well as any Events they are waiting to be selected for | Event, FirebaseFirestore, MyEventAdapter, FirebaseUser, EventLottery |
+| Displays the Entrant's current Events that they were selected for as well as any Events they are waiting to be selected for | Event, FirebaseFirestore, MyEventAdapter, FirebaseUser, EventFragmentEntrant, NotificationLogger |
 
 ### NotificationCenterFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays a screen that allows Entrants to choose whether or not they want to be notified when selected for an event, in addition to clearing all notifications they have received | FirebaseFirestore, EventLottery |
+| Displays a screen that allows Entrants to choose whether or not they want to be notified when selected for an event, in addition to clearing all notifications they have received | FirebaseFirestore |
 
 ### NotificationLog
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores all information about a notification for a certain Event such as the notification log ID, Organizer name, Entrant name, etc. that can be displayed for Admin's in the notification log | BrowseNotificationsFragment, NotificationLogAdapter |
+| Stores all information about a notification for a certain Event such as the notification log ID, Organizer name, Entrant name, etc. that can be displayed for Admin's in the notification log | None |
 
 ### NotificationLogAdapter
 | Responsibilities | Collaborators |
 | --- | --- |
-| An adapter to properly show all information about a notification to an Admin | NotificationLog, BrowseNotificationsFragment |
+| An adapter to properly show all information about a notification to an Admin | NotificationLog |
 
 ### NotificationLogger 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Helper class that assists in adding notification logs into the FirebaseFirestore database | FirebaseFirestore, FirebaseAuth, FragmentCancelledEntrants, FragmentFinalList, FragmentSelectedEntrants, FragmentWaitingList, MyEventsActivity |
+| Helper class that assists in adding notification logs into the FirebaseFirestore database | FirebaseFirestore, FirebaseAuth, NotificationLog |
 
 ### UpdateProfileFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows Entrants to update their profile information as well as delete their account | FirebaseFirestore, FirebaseAuth, FirebaseUser, EventLottery, MyEventsActivity |
+| Allows Entrants to update their profile information as well as delete their account | FirebaseFirestore, FirebaseAuth, FirebaseUser |
 
 ### WaitingListEntrants
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores Entrant name, join date, and acceptance status for an Event waiting list |  FragmentWaitingList |
+| Stores Entrant name, join date, and acceptance status for an Event waiting list | None |
