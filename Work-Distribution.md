@@ -108,7 +108,18 @@
 * Implemented other UI edits and misc bug fixes within EventArrayAdapter
 
 ### Mersimoy
-*
+* (US 01.05.01) Implemented additional chance selection when users decline
+* (US 01.05.02) Implemented accept invitation functionality
+* (US 01.05.03) Implemented decline invitation functionality
+* (US 03.05.01) Implemented profile browsing for admin
+* (US 03.07.01) Implemented organizer removal functionality for admin
+* (US 03.06.01) Implemented image browsing for admin
+* Implemented MyEventsActivity screen where a user can see their selected and waiting list in horizontal scroll view
+* Implemented bottom navigation bar in both admin and entrant parts
+* Fixed UI for Entrant
+* Added javadoc comments for admin and entrant parts
+* Created unit and UI tests for both admin and entrant
+* Updated the storyboard
 
 ### Bhoomi
 * US 03.03.01 
