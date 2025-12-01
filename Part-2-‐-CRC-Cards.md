@@ -88,31 +88,66 @@
 | --- | --- |
 | Allows Admin to view all User information and delete Users from the app | User, BrowseEventsFragment, BrowseImagesFragment, BrowseNotificationsFragment, BrowseProfileAdapter, FirebaseFirestore |
 
+### CancelledEntrant
+| Responsibilities | Collaborators |
+| --- | --- |
+| A class that represent and holds Entrant information who rejected an event offer or have been rejected by the Organizer after being picked by the lottery system. Shows reason for cancelling | User, FragmentCancelledEntrants |
+
+### FinalListEntrant
+| Responsibilities | Collaborators |
+| --- | --- |
+| Represents an Entrant that is in the final, accepted list of an Event after the lottery and after Entrants confirm their enrollment | User, FragmentFinalList |
+
+### FragmentCancelledEntrants
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allows Organizers to see all cancelled Entrants (whether that be Entrants who declined invitations or have been rejected by an Organizer) | FirebaseFirestore, CancelledEntrant |
+
+### FragmentEditEvent
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allows Organizers to edit the information on an event that they created | Event, FirebaseFirestore ManageEvents, |
+
+### FragmentFinalList
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+
 ### INCOMPLETE 
 
-### BrowseEventsAdapter
-| Responsibilities | Collaborators |
-| --- | --- |
-| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
 
-### BrowseEventsAdapter
-| Responsibilities | Collaborators |
-| --- | --- |
-| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
 
-### BrowseEventsAdapter
-| Responsibilities | Collaborators |
-| --- | --- |
-| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
 
-### BrowseEventsAdapter
+ 
+### FragmentMapView
 | Responsibilities | Collaborators |
 | --- | --- |
-| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
+| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
 
-### BrowseEventsAdapter
+### FragmentFinalList
 | Responsibilities | Collaborators |
 | --- | --- |
-| An adapter used to display the custom class "Event" is displayed for Admins | Event, BrowseEventsFragment |
+| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+
+### FragmentFinalList
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+
+### FragmentFinalList
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+
+### FragmentFinalList
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+
+### FragmentFinalList
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays the finalized list of all Entrants that got chosen by the lottery and accepted | FinalListEntrant |
+
 
 
