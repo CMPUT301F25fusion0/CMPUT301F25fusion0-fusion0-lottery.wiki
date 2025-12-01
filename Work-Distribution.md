@@ -92,6 +92,7 @@
 
 ### Joshua
 * Updated Edit Events date errors
+* Fixed Organizer UI
 * US 02.05.01 Selecting entrants
 * US 02.05.02
 * US 02.05.03
